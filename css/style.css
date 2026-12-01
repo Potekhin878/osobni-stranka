@@ -325,3 +325,14 @@ footer {
 }
 
 
+/* 5. Omezen├í pr┼»hlednost */
+
+@media (prefers-reduced-transparency: reduce) {
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+}
+
+
