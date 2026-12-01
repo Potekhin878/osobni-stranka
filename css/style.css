@@ -375,3 +375,12 @@ footer {
 
 
 
+
+main:focus-visible {
+  outline-offset: -0.25rem;
+}
+
+.skip-link {
+  max-width: calc(100% - 2rem);
+  overflow-wrap: anywhere;
+}
