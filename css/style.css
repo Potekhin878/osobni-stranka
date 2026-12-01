@@ -245,3 +245,21 @@ footer {
 }
 
 
+/* 2. Tmav├╜ re┼╛im */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --bg: #101827;
+    --text: #f1f5f9;
+    --card: rgba(30, 41, 59, 0.94);
+    --surface: #1e293b;
+    --link: #a5ceff;
+    --border: #94a3b8;
+    --focus: #facc15;
+    --accent: #334155;
+  }
+}
+
+
