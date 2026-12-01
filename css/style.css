@@ -1,33 +1,247 @@
-@media (min-width: 40em) {
-  /* TODO */
+﻿
+:root {
+  color-scheme: light;
+
+  --bg: #edf3fa;
+  --text: #17243b;
+  --card: rgba(255, 255, 255, 0.94);
+  --surface: #ffffff;
+  --link: #174b93;
+  --border: #64748b;
+  --focus: #174b93;
+  --accent: #dbeafe;
 }
 
-@media (min-width: 60em) {
-  /* TODO */
+* {
+  box-sizing: border-box;
 }
 
-@media (min-width: 80em) {
-  /* TODO */
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* TODO */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.site-header {
+  background-color: var(--surface);
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 0.125rem solid var(--border);
+}
+
+.site-header p {
+  margin: 0.5rem 0 1.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-top: 0;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.6rem 1.25rem;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--accent);
+  font-weight: bold;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  transition: background-color 0.2s ease;
+}
+
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+
+nav a:hover {
+  background-color: var(--surface);
+}
+
+:focus-visible {
+  outline: 0.1875rem solid var(--focus);
+  outline-offset: 0.25rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: -10rem;
+  left: 1rem;
+  background: var(--surface);
+  padding: 1rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+main {
+  max-width: 75rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.card {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  background-color: var(--card);
+  border: 0.0625rem solid var(--border);
+  border-radius: 1rem;
+  backdrop-filter: blur(0.5rem);
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.08);
+  animation: appear 0.4s ease;
+}
+
+@keyframes appear {
+  from {
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    transform: translateY(0);
   }
 }
 
-@media (prefers-contrast: more) {
-  /* TODO */
+img,
+svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  /* TODO */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--surface);
 }
 
-@media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+caption {
+  font-weight: bold;
+  padding: 1rem;
 }
 
-@media (forced-colors: active) {
-  /* TODO */
+th,
+td {
+  border: 0.0625rem solid var(--border);
+  padding: 0.75rem;
+  text-align: left;
 }
+
+thead {
+  background-color: var(--accent);
+}
+
+address {
+  font-style: normal;
+}
+
+footer {
+  padding: 1.5rem;
+  background-color: var(--surface);
+  border-top: 0.0625rem solid var(--border);
+  text-align: center;
+}
+
+
+/* 1. Responzivn├¡ rozlo┼╛en├¡ ΓÇô tablet */
+
+@media (min-width: 40em) {
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  #projekty {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  #projekty > h2 {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Responzivn├¡ rozlo┼╛en├¡ ΓÇô po─ì├¡ta─ì */
+
+@media (min-width: 60em) {
+  #projekty {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .card {
+    padding: 1.75rem;
+  }
+}
+
+/* Responzivn├¡ rozlo┼╛en├¡ ΓÇô velk├í obrazovka */
+
+@media (min-width: 80em) {
+  main {
+    padding: 2rem;
+  }
+
+  .site-header {
+    padding: 3rem 2rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  #projekty {
+    gap: 1.5rem;
+  }
+}
+
+
