@@ -6,7 +6,7 @@
   --text: #17243b;
   --card: rgba(255, 255, 255, 0.94);
   --surface: #ffffff;
-  --link: #164e63;
+  --link: #123b70;
   --border: #64748b;
   --focus: #174b93;
   --accent: #dbeafe;
@@ -370,6 +370,7 @@ footer {
     outline: 0.1875rem solid Highlight;
   }
 }
+
 
 
 
