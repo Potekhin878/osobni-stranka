@@ -375,3 +375,7 @@ footer {
 
 
 
+
+main:focus-visible {
+  outline-offset: -0.25rem;
+}
