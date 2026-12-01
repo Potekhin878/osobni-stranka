@@ -116,3 +116,14 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | --- | --- | --- | --- | --- |
 | 4.1.2 | Name, Role, Value | A | TODO | TODO |
 | 4.1.3 | Status Messages | AA | TODO | TODO |
+
+## Nalezy z kontroly zdrojoveho kodu
+
+| Nalez | Uprava | Commit |
+|---|---|---|
+| Obrazky byly vlozeny jako inline SVG bez atributu alt | Samostatne SVG soubory a img s alt | 1a4b4fa |
+| Obrys fokusu hlavniho obsahu mohl presahovat okraj displeje | Fokus posunuty dovnitr | f98465e |
+| Skip link nemel omezenou maximalni sirku | Omezena sirka a zalamovani textu | 51c6a68 |
+
+Zmeny byly provedeny na zaklade kontroly kodu.
+Vysledky testovani v prohlizeci je nutne overit.
