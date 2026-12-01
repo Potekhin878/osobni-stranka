@@ -263,3 +263,52 @@ footer {
 }
 
 
+/* 3. Zv├╜┼íen├╜ kontrast */
+
+@media (prefers-contrast: more) {
+  :root {
+    --bg: #ffffff;
+    --text: #000000;
+    --card: #ffffff;
+    --surface: #ffffff;
+    --link: #000080;
+    --border: #000000;
+    --focus: #000000;
+    --accent: #ffffff;
+  }
+
+  .card,
+  nav a,
+  th,
+  td {
+    border-width: 0.125rem;
+  }
+
+  .card {
+    box-shadow: none;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.15em;
+  }
+}
+
+
+/* Kombinace tmav├⌐ho re┼╛imu a zv├╜┼íen├⌐ho kontrastu */
+
+@media (prefers-color-scheme: dark)
+  and (prefers-contrast: more) {
+  :root {
+    color-scheme: dark;
+
+    --bg: #000000;
+    --text: #ffffff;
+    --card: #000000;
+    --surface: #000000;
+    --link: #ffff00;
+    --border: #ffffff;
+    --focus: #ffff00;
+    --accent: #000000;
+  }
+}
