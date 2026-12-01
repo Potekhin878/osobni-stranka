@@ -312,3 +312,16 @@ footer {
     --accent: #000000;
   }
 }
+/* 4. Omezen├╜ pohyb */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
